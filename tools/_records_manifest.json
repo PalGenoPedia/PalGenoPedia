@@ -2263,22 +2263,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-fakhoora-schule/",
-      "path": "/war-crimes/schools/de/al-fakhoora-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-fakhoora-school/",
+      "path": "/war-crimes/schools/de/al-fakhoora-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-000",
-      "slug": "al-fakhoora-schule",
+      "slug": "al-fakhoora-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%81%D8%AE%D9%88%D8%B1%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-الفخورة/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-fakhoora-school/",
+      "path": "/war-crimes/schools/ar/al-fakhoora-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-000",
-      "slug": "مدرسة-الفخورة",
+      "slug": "al-fakhoora-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2293,22 +2293,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/abu-hussein-schule-maedchen/",
-      "path": "/war-crimes/schools/de/abu-hussein-schule-maedchen/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/abu-hussein-school-girls/",
+      "path": "/war-crimes/schools/de/abu-hussein-school-girls/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-001",
-      "slug": "abu-hussein-schule-maedchen",
+      "slug": "abu-hussein-school-girls",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A3%D8%A8%D9%88-%D8%AD%D8%B3%D9%8A%D9%86-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D8%AA/",
-      "path": "/war-crimes/schools/ar/مدرسة-أبو-حسين-للبنات/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/abu-hussein-school-girls/",
+      "path": "/war-crimes/schools/ar/abu-hussein-school-girls/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-001",
-      "slug": "مدرسة-أبو-حسين-للبنات",
+      "slug": "abu-hussein-school-girls",
       "incidents": 1,
       "indexable": true
     },
@@ -2323,22 +2323,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/osama-bin-zaid-schule/",
-      "path": "/war-crimes/schools/de/osama-bin-zaid-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/osama-bin-zaid-school/",
+      "path": "/war-crimes/schools/de/osama-bin-zaid-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-002",
-      "slug": "osama-bin-zaid-schule",
+      "slug": "osama-bin-zaid-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A3%D8%B3%D8%A7%D9%85%D8%A9-%D8%A8%D9%86-%D8%B2%D9%8A%D8%AF/",
-      "path": "/war-crimes/schools/ar/مدرسة-أسامة-بن-زيد/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/osama-bin-zaid-school/",
+      "path": "/war-crimes/schools/ar/osama-bin-zaid-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-002",
-      "slug": "مدرسة-أسامة-بن-زيد",
+      "slug": "osama-bin-zaid-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2353,22 +2353,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-buraq-schule/",
-      "path": "/war-crimes/schools/de/al-buraq-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-buraq-school/",
+      "path": "/war-crimes/schools/de/al-buraq-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-003",
-      "slug": "al-buraq-schule",
+      "slug": "al-buraq-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D9%82/",
-      "path": "/war-crimes/schools/ar/مدرسة-البراق/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-buraq-school/",
+      "path": "/war-crimes/schools/ar/al-buraq-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-003",
-      "slug": "مدرسة-البراق",
+      "slug": "al-buraq-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2383,22 +2383,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-falah-schule/",
-      "path": "/war-crimes/schools/de/al-falah-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-falah-school/",
+      "path": "/war-crimes/schools/de/al-falah-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-004",
-      "slug": "al-falah-schule",
+      "slug": "al-falah-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%AD/",
-      "path": "/war-crimes/schools/ar/مدرسة-الفلاح/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-falah-school/",
+      "path": "/war-crimes/schools/ar/al-falah-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-004",
-      "slug": "مدرسة-الفلاح",
+      "slug": "al-falah-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2413,22 +2413,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-tabaeen-schule/",
-      "path": "/war-crimes/schools/de/al-tabaeen-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-tabaeen-school/",
+      "path": "/war-crimes/schools/de/al-tabaeen-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-005",
-      "slug": "al-tabaeen-schule",
+      "slug": "al-tabaeen-school",
       "incidents": 3,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D9%8A%D9%86/",
-      "path": "/war-crimes/schools/ar/مدرسة-التابعين/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-tabaeen-school/",
+      "path": "/war-crimes/schools/ar/al-tabaeen-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-005",
-      "slug": "مدرسة-التابعين",
+      "slug": "al-tabaeen-school",
       "incidents": 3,
       "indexable": true
     },
@@ -2443,22 +2443,22 @@
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/maghazi-unrwa-schule/",
-      "path": "/war-crimes/schools/de/maghazi-unrwa-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/maghazi-unrwa-school/",
+      "path": "/war-crimes/schools/de/maghazi-unrwa-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-006",
-      "slug": "maghazi-unrwa-schule",
+      "slug": "maghazi-unrwa-school",
       "incidents": 0,
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D9%85%D8%A7%D8%BA%D8%A7%D8%B2%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%86%D8%B1%D9%88%D8%A7/",
-      "path": "/war-crimes/schools/ar/مدرسة-ماغازي-التابعة-لوكالة-الأونروا/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/maghazi-unrwa-school/",
+      "path": "/war-crimes/schools/ar/maghazi-unrwa-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-006",
-      "slug": "مدرسة-ماغازي-التابعة-لوكالة-الأونروا",
+      "slug": "maghazi-unrwa-school",
       "incidents": 0,
       "indexable": false
     },
@@ -2473,22 +2473,22 @@
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/maghazi-sekundarschule-fuer-maedchen/",
-      "path": "/war-crimes/schools/de/maghazi-sekundarschule-fuer-maedchen/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/maghazi-secondary-girls-school/",
+      "path": "/war-crimes/schools/de/maghazi-secondary-girls-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-007",
-      "slug": "maghazi-sekundarschule-fuer-maedchen",
+      "slug": "maghazi-secondary-girls-school",
       "incidents": 0,
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D9%85%D8%A7%D8%BA%D8%A7%D8%B2%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D8%AA/",
-      "path": "/war-crimes/schools/ar/مدرسة-ماغازي-الثانوية-للبنات/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/maghazi-secondary-girls-school/",
+      "path": "/war-crimes/schools/ar/maghazi-secondary-girls-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-007",
-      "slug": "مدرسة-ماغازي-الثانوية-للبنات",
+      "slug": "maghazi-secondary-girls-school",
       "incidents": 0,
       "indexable": false
     },
@@ -2503,22 +2503,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/haifa-schule/",
-      "path": "/war-crimes/schools/de/haifa-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/haifa-school/",
+      "path": "/war-crimes/schools/de/haifa-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-008",
-      "slug": "haifa-schule",
+      "slug": "haifa-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%AD%D9%8A%D9%81%D8%A7/",
-      "path": "/war-crimes/schools/ar/مدرسة-حيفا/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/haifa-school/",
+      "path": "/war-crimes/schools/ar/haifa-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-008",
-      "slug": "مدرسة-حيفا",
+      "slug": "haifa-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2533,22 +2533,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/an-nazla-grundschule/",
-      "path": "/war-crimes/schools/de/an-nazla-grundschule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/an-nazla-elementary-school/",
+      "path": "/war-crimes/schools/de/an-nazla-elementary-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-009",
-      "slug": "an-nazla-grundschule",
+      "slug": "an-nazla-elementary-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D9%84%D8%A7-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-النازلا-الابتدائية/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/an-nazla-elementary-school/",
+      "path": "/war-crimes/schools/ar/an-nazla-elementary-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-009",
-      "slug": "مدرسة-النازلا-الابتدائية",
+      "slug": "an-nazla-elementary-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2563,22 +2563,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-sardi-schule/",
-      "path": "/war-crimes/schools/de/al-sardi-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-sardi-school/",
+      "path": "/war-crimes/schools/de/al-sardi-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-010",
-      "slug": "al-sardi-schule",
+      "slug": "al-sardi-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%B3%D8%B1%D8%AF%D9%8A/",
-      "path": "/war-crimes/schools/ar/مدرسة-السردي/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-sardi-school/",
+      "path": "/war-crimes/schools/ar/al-sardi-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-010",
-      "slug": "مدرسة-السردي",
+      "slug": "al-sardi-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2593,22 +2593,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-jawni-schule/",
-      "path": "/war-crimes/schools/de/al-jawni-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-jawni-school/",
+      "path": "/war-crimes/schools/de/al-jawni-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-011",
-      "slug": "al-jawni-schule",
+      "slug": "al-jawni-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D9%88%D9%86%D9%8A/",
-      "path": "/war-crimes/schools/ar/مدرسة-الجاوني/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-jawni-school/",
+      "path": "/war-crimes/schools/ar/al-jawni-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-011",
-      "slug": "مدرسة-الجاوني",
+      "slug": "al-jawni-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2623,22 +2623,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-awda-schule/",
-      "path": "/war-crimes/schools/de/al-awda-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-awda-school/",
+      "path": "/war-crimes/schools/de/al-awda-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-012",
-      "slug": "al-awda-schule",
+      "slug": "al-awda-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-العودة/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-awda-school/",
+      "path": "/war-crimes/schools/ar/al-awda-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-012",
-      "slug": "مدرسة-العودة",
+      "slug": "al-awda-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2653,22 +2653,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/khadija-maedchenschule/",
-      "path": "/war-crimes/schools/de/khadija-maedchenschule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/khadija-girls-school/",
+      "path": "/war-crimes/schools/de/khadija-girls-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-013",
-      "slug": "khadija-maedchenschule",
+      "slug": "khadija-girls-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%AE%D8%AF%D9%8A%D8%AC%D8%A9-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D8%AA/",
-      "path": "/war-crimes/schools/ar/مدرسة-خديجة-للبنات/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/khadija-girls-school/",
+      "path": "/war-crimes/schools/ar/khadija-girls-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-013",
-      "slug": "مدرسة-خديجة-للبنات",
+      "slug": "khadija-girls-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2683,22 +2683,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/rufaida-maedchengymnasium/",
-      "path": "/war-crimes/schools/de/rufaida-maedchengymnasium/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/rufaida-girls-high-school/",
+      "path": "/war-crimes/schools/de/rufaida-girls-high-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-014",
-      "slug": "rufaida-maedchengymnasium",
+      "slug": "rufaida-girls-high-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B1%D9%88%D9%81%D9%8A%D8%AF%D8%A7-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D8%AA/",
-      "path": "/war-crimes/schools/ar/مدرسة-روفيدا-الثانوية-للبنات/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/rufaida-girls-high-school/",
+      "path": "/war-crimes/schools/ar/rufaida-girls-high-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-014",
-      "slug": "مدرسة-روفيدا-الثانوية-للبنات",
+      "slug": "rufaida-girls-high-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2713,22 +2713,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/holy-family-schule/",
-      "path": "/war-crimes/schools/de/holy-family-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/holy-family-school/",
+      "path": "/war-crimes/schools/de/holy-family-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-015",
-      "slug": "holy-family-schule",
+      "slug": "holy-family-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-العائلة-المقدسة/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/holy-family-school/",
+      "path": "/war-crimes/schools/ar/holy-family-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-015",
-      "slug": "مدرسة-العائلة-المقدسة",
+      "slug": "holy-family-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2743,22 +2743,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/shadia-abu-ghazala-schule/",
-      "path": "/war-crimes/schools/de/shadia-abu-ghazala-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/shadia-abu-ghazala-school/",
+      "path": "/war-crimes/schools/de/shadia-abu-ghazala-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-016",
-      "slug": "shadia-abu-ghazala-schule",
+      "slug": "shadia-abu-ghazala-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B4%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A3%D8%A8%D9%88-%D8%BA%D8%B2%D8%A7%D9%84%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-شادية-أبو-غزالة/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/shadia-abu-ghazala-school/",
+      "path": "/war-crimes/schools/ar/shadia-abu-ghazala-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-016",
-      "slug": "مدرسة-شادية-أبو-غزالة",
+      "slug": "shadia-abu-ghazala-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2773,22 +2773,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/fahmi-al-jarjawi-schule/",
-      "path": "/war-crimes/schools/de/fahmi-al-jarjawi-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/fahmi-al-jarjawi-school/",
+      "path": "/war-crimes/schools/de/fahmi-al-jarjawi-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-017",
-      "slug": "fahmi-al-jarjawi-schule",
+      "slug": "fahmi-al-jarjawi-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D9%81%D9%87%D9%85%D9%8A-%D8%A7%D9%84%D8%AC%D8%B1%D8%AC%D8%A7%D9%88%D9%8A/",
-      "path": "/war-crimes/schools/ar/مدرسة-فهمي-الجرجاوي/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/fahmi-al-jarjawi-school/",
+      "path": "/war-crimes/schools/ar/fahmi-al-jarjawi-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-017",
-      "slug": "مدرسة-فهمي-الجرجاوي",
+      "slug": "fahmi-al-jarjawi-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2803,22 +2803,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-farabi-schule/",
-      "path": "/war-crimes/schools/de/al-farabi-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-farabi-school/",
+      "path": "/war-crimes/schools/de/al-farabi-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-018",
-      "slug": "al-farabi-schule",
+      "slug": "al-farabi-school",
       "incidents": 2,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%A7%D8%A8%D9%8A/",
-      "path": "/war-crimes/schools/ar/مدرسة-الفارابي/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-farabi-school/",
+      "path": "/war-crimes/schools/ar/al-farabi-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-018",
-      "slug": "مدرسة-الفارابي",
+      "slug": "al-farabi-school",
       "incidents": 2,
       "indexable": true
     },
@@ -2833,22 +2833,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/ibn-rushd-schule/",
-      "path": "/war-crimes/schools/de/ibn-rushd-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/ibn-rushd-school/",
+      "path": "/war-crimes/schools/de/ibn-rushd-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-019",
-      "slug": "ibn-rushd-schule",
+      "slug": "ibn-rushd-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D8%A8%D9%86-%D8%B1%D8%B4%D8%AF/",
-      "path": "/war-crimes/schools/ar/مدرسة-ابن-رشد/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/ibn-rushd-school/",
+      "path": "/war-crimes/schools/ar/ibn-rushd-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-019",
-      "slug": "مدرسة-ابن-رشد",
+      "slug": "ibn-rushd-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2863,22 +2863,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/fatima-bint-asad-schule/",
-      "path": "/war-crimes/schools/de/fatima-bint-asad-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/fatima-bint-asad-school/",
+      "path": "/war-crimes/schools/de/fatima-bint-asad-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-020",
-      "slug": "fatima-bint-asad-schule",
+      "slug": "fatima-bint-asad-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D8%A8%D9%86%D8%AA-%D8%A3%D8%B3%D8%AF/",
-      "path": "/war-crimes/schools/ar/مدرسة-فاطمة-بنت-أسد/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/fatima-bint-asad-school/",
+      "path": "/war-crimes/schools/ar/fatima-bint-asad-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-020",
-      "slug": "مدرسة-فاطمة-بنت-أسد",
+      "slug": "fatima-bint-asad-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2893,22 +2893,22 @@
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/britische-internationale-schule-bis-gaza/",
-      "path": "/war-crimes/schools/de/britische-internationale-schule-bis-gaza/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/british-international-school-bis-gaza/",
+      "path": "/war-crimes/schools/de/british-international-school-bis-gaza/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-021",
-      "slug": "britische-internationale-schule-bis-gaza",
+      "slug": "british-international-school-bis-gaza",
       "incidents": 0,
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-bis-%D8%BA%D8%B2%D8%A9/",
-      "path": "/war-crimes/schools/ar/المدرسة-البريطانية-الدولية-bis-غزة/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/british-international-school-bis-gaza/",
+      "path": "/war-crimes/schools/ar/british-international-school-bis-gaza/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-021",
-      "slug": "المدرسة-البريطانية-الدولية-bis-غزة",
+      "slug": "british-international-school-bis-gaza",
       "incidents": 0,
       "indexable": false
     },
@@ -2933,12 +2933,12 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%AE%D8%B2%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-شهداء-خزاعة-الثانوية/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/khuza-a-martyrs-secondary-school/",
+      "path": "/war-crimes/schools/ar/khuza-a-martyrs-secondary-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-022",
-      "slug": "مدرسة-شهداء-خزاعة-الثانوية",
+      "slug": "khuza-a-martyrs-secondary-school",
       "incidents": 1,
       "indexable": true
     },
@@ -2953,22 +2953,22 @@
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/abasan-grundschule/",
-      "path": "/war-crimes/schools/de/abasan-grundschule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/abasan-basic-school/",
+      "path": "/war-crimes/schools/de/abasan-basic-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-023",
-      "slug": "abasan-grundschule",
+      "slug": "abasan-basic-school",
       "incidents": 0,
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A3%D8%A8%D8%A7%D8%B3%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-أباسان-الأساسية/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/abasan-basic-school/",
+      "path": "/war-crimes/schools/ar/abasan-basic-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-023",
-      "slug": "مدرسة-أباسان-الأساسية",
+      "slug": "abasan-basic-school",
       "incidents": 0,
       "indexable": false
     },
@@ -2983,22 +2983,22 @@
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/abasan-al-jadeeda-grundschule/",
-      "path": "/war-crimes/schools/de/abasan-al-jadeeda-grundschule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/abasan-al-jadeeda-basic-school/",
+      "path": "/war-crimes/schools/de/abasan-al-jadeeda-basic-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-024",
-      "slug": "abasan-al-jadeeda-grundschule",
+      "slug": "abasan-al-jadeeda-basic-school",
       "incidents": 0,
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B9%D8%A8%D8%B3%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-عبسان-الجديدة-الأساسية/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/abasan-al-jadeeda-basic-school/",
+      "path": "/war-crimes/schools/ar/abasan-al-jadeeda-basic-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-024",
-      "slug": "مدرسة-عبسان-الجديدة-الأساسية",
+      "slug": "abasan-al-jadeeda-basic-school",
       "incidents": 0,
       "indexable": false
     },
@@ -3013,22 +3013,22 @@
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/abbas-mahmoud-al-akkad-grund-und-sekundarschule-fuer-maedchen/",
-      "path": "/war-crimes/schools/de/abbas-mahmoud-al-akkad-grund-und-sekundarschule-fuer-maedchen/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/abbas-mahmoud-al-akkad-basic-and-secondary-girls-school/",
+      "path": "/war-crimes/schools/de/abbas-mahmoud-al-akkad-basic-and-secondary-girls-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-025",
-      "slug": "abbas-mahmoud-al-akkad-grund-und-sekundarschule-fuer-maedchen",
+      "slug": "abbas-mahmoud-al-akkad-basic-and-secondary-girls-school",
       "incidents": 0,
       "indexable": false
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B9%D8%A8%D8%A7%D8%B3-%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D8%AA/",
-      "path": "/war-crimes/schools/ar/مدرسة-عباس-محمود-العقاد-الابتدائية-والثانوية-للبنات/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/abbas-mahmoud-al-akkad-basic-and-secondary-girls-school/",
+      "path": "/war-crimes/schools/ar/abbas-mahmoud-al-akkad-basic-and-secondary-girls-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-025",
-      "slug": "مدرسة-عباس-محمود-العقاد-الابتدائية-والثانوية-للبنات",
+      "slug": "abbas-mahmoud-al-akkad-basic-and-secondary-girls-school",
       "incidents": 0,
       "indexable": false
     },
@@ -3043,22 +3043,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/de/al-nazla-schule/",
-      "path": "/war-crimes/schools/de/al-nazla-schule/",
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-nazla-school/",
+      "path": "/war-crimes/schools/de/al-nazla-school/",
       "lang": "de",
       "section": "schools",
       "id": "FAC-026",
-      "slug": "al-nazla-schule",
+      "slug": "al-nazla-school",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%86%D8%B2%D9%84%D8%A9/",
-      "path": "/war-crimes/schools/ar/مدرسة-النزلة/",
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/al-nazla-school/",
+      "path": "/war-crimes/schools/ar/al-nazla-school/",
       "lang": "ar",
       "section": "schools",
       "id": "FAC-026",
-      "slug": "مدرسة-النزلة",
+      "slug": "al-nazla-school",
       "incidents": 1,
       "indexable": true
     },
