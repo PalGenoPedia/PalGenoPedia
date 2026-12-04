@@ -1708,22 +1708,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/gaza-universitaet/",
-      "path": "/war-crimes/universities/de/gaza-universitaet/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/gaza-university/",
+      "path": "/war-crimes/universities/de/gaza-university/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-000",
-      "slug": "gaza-universitaet",
+      "slug": "gaza-university",
       "incidents": 2,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%BA%D8%B2%D8%A9/",
-      "path": "/war-crimes/universities/ar/جامعة-غزة/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/gaza-university/",
+      "path": "/war-crimes/universities/ar/gaza-university/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-000",
-      "slug": "جامعة-غزة",
+      "slug": "gaza-university",
       "incidents": 2,
       "indexable": true
     },
@@ -1738,22 +1738,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/islamische-universitaet-von-gaza/",
-      "path": "/war-crimes/universities/de/islamische-universitaet-von-gaza/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/islamic-university-of-gaza/",
+      "path": "/war-crimes/universities/de/islamic-university-of-gaza/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-001",
-      "slug": "islamische-universitaet-von-gaza",
+      "slug": "islamic-university-of-gaza",
       "incidents": 9,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9/",
-      "path": "/war-crimes/universities/ar/الجامعة-الإسلامية-في-غزة/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/islamic-university-of-gaza/",
+      "path": "/war-crimes/universities/ar/islamic-university-of-gaza/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-001",
-      "slug": "الجامعة-الإسلامية-في-غزة",
+      "slug": "islamic-university-of-gaza",
       "incidents": 9,
       "indexable": true
     },
@@ -1768,22 +1768,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/israa-universitaet/",
-      "path": "/war-crimes/universities/de/israa-universitaet/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/israa-university/",
+      "path": "/war-crimes/universities/de/israa-university/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-002",
-      "slug": "israa-universitaet",
+      "slug": "israa-university",
       "incidents": 2,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1/",
-      "path": "/war-crimes/universities/ar/جامعة-إسراء/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/israa-university/",
+      "path": "/war-crimes/universities/ar/israa-university/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-002",
-      "slug": "جامعة-إسراء",
+      "slug": "israa-university",
       "incidents": 2,
       "indexable": true
     },
@@ -1798,22 +1798,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/al-azhar-universitaet-gaza/",
-      "path": "/war-crimes/universities/de/al-azhar-universitaet-gaza/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/al-azhar-university-gaza/",
+      "path": "/war-crimes/universities/de/al-azhar-university-gaza/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-003",
-      "slug": "al-azhar-universitaet-gaza",
+      "slug": "al-azhar-university-gaza",
       "incidents": 11,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D8%BA%D8%B2%D8%A9/",
-      "path": "/war-crimes/universities/ar/جامعة-الأزهر-غزة/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/al-azhar-university-gaza/",
+      "path": "/war-crimes/universities/ar/al-azhar-university-gaza/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-003",
-      "slug": "جامعة-الأزهر-غزة",
+      "slug": "al-azhar-university-gaza",
       "incidents": 11,
       "indexable": true
     },
@@ -1828,22 +1828,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/al-aqsa-universitaet/",
-      "path": "/war-crimes/universities/de/al-aqsa-universitaet/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/al-aqsa-university/",
+      "path": "/war-crimes/universities/de/al-aqsa-university/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-004",
-      "slug": "al-aqsa-universitaet",
+      "slug": "al-aqsa-university",
       "incidents": 7,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89/",
-      "path": "/war-crimes/universities/ar/جامعة-الأقصى/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/al-aqsa-university/",
+      "path": "/war-crimes/universities/ar/al-aqsa-university/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-004",
-      "slug": "جامعة-الأقصى",
+      "slug": "al-aqsa-university",
       "incidents": 7,
       "indexable": true
     },
@@ -1858,22 +1858,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/universitaet-von-palaestina/",
-      "path": "/war-crimes/universities/de/universitaet-von-palaestina/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/university-of-palestine/",
+      "path": "/war-crimes/universities/de/university-of-palestine/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-005",
-      "slug": "universitaet-von-palaestina",
+      "slug": "university-of-palestine",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86/",
-      "path": "/war-crimes/universities/ar/جامعة-فلسطين/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/university-of-palestine/",
+      "path": "/war-crimes/universities/ar/university-of-palestine/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-005",
-      "slug": "جامعة-فلسطين",
+      "slug": "university-of-palestine",
       "incidents": 1,
       "indexable": true
     },
@@ -1888,22 +1888,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/palaestinensisches-technisches-college/",
-      "path": "/war-crimes/universities/de/palaestinensisches-technisches-college/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/palestine-technical-college/",
+      "path": "/war-crimes/universities/de/palestine-technical-college/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-006",
-      "slug": "palaestinensisches-technisches-college",
+      "slug": "palestine-technical-college",
       "incidents": 1,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D9%83%D9%84%D9%8A%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9/",
-      "path": "/war-crimes/universities/ar/كلية-فلسطين-التقنية/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/palestine-technical-college/",
+      "path": "/war-crimes/universities/ar/palestine-technical-college/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-006",
-      "slug": "كلية-فلسطين-التقنية",
+      "slug": "palestine-technical-college",
       "incidents": 1,
       "indexable": true
     },
@@ -1928,12 +1928,12 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A%D8%A9-ucas/",
-      "path": "/war-crimes/universities/ar/كلية-العلوم-التطبيقية-الجامعية-ucas/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/university-college-of-applied-sciences-ucas/",
+      "path": "/war-crimes/universities/ar/university-college-of-applied-sciences-ucas/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-007",
-      "slug": "كلية-العلوم-التطبيقية-الجامعية-ucas",
+      "slug": "university-college-of-applied-sciences-ucas",
       "incidents": 5,
       "indexable": true
     },
@@ -1958,12 +1958,12 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%BA%D8%B2%D8%A9/",
-      "path": "/war-crimes/universities/ar/جامعة-القدس-المفتوحة-غزة/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/al-quds-open-university-gaza/",
+      "path": "/war-crimes/universities/ar/al-quds-open-university-gaza/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-008",
-      "slug": "جامعة-القدس-المفتوحة-غزة",
+      "slug": "al-quds-open-university-gaza",
       "incidents": 3,
       "indexable": true
     },
@@ -1978,22 +1978,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/arabische-hochschule-fuer-angewandte-wissenschaften/",
-      "path": "/war-crimes/universities/de/arabische-hochschule-fuer-angewandte-wissenschaften/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/arab-college-for-applied-sciences/",
+      "path": "/war-crimes/universities/de/arab-college-for-applied-sciences/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-009",
-      "slug": "arabische-hochschule-fuer-angewandte-wissenschaften",
+      "slug": "arab-college-for-applied-sciences",
       "incidents": 2,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%A7%D9%84%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A%D8%A9/",
-      "path": "/war-crimes/universities/ar/الكلية-العربية-للعلوم-التطبيقية/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/arab-college-for-applied-sciences/",
+      "path": "/war-crimes/universities/ar/arab-college-for-applied-sciences/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-009",
-      "slug": "الكلية-العربية-للعلوم-التطبيقية",
+      "slug": "arab-college-for-applied-sciences",
       "incidents": 2,
       "indexable": true
     },
@@ -2008,22 +2008,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/palestine-college-fuer-krankenpflege-und-hebammenwesen/",
-      "path": "/war-crimes/universities/de/palestine-college-fuer-krankenpflege-und-hebammenwesen/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/palestine-college-of-nursing-and-midwifery/",
+      "path": "/war-crimes/universities/de/palestine-college-of-nursing-and-midwifery/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-010",
-      "slug": "palestine-college-fuer-krankenpflege-und-hebammenwesen",
+      "slug": "palestine-college-of-nursing-and-midwifery",
       "incidents": 0,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D9%83%D9%84%D9%8A%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D9%84%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B6-%D9%88%D8%A7%D9%84%D9%82%D8%A8%D8%A7%D9%84%D8%A9/",
-      "path": "/war-crimes/universities/ar/كلية-فلسطين-للتمريض-والقبالة/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/palestine-college-of-nursing-and-midwifery/",
+      "path": "/war-crimes/universities/ar/palestine-college-of-nursing-and-midwifery/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-010",
-      "slug": "كلية-فلسطين-للتمريض-والقبالة",
+      "slug": "palestine-college-of-nursing-and-midwifery",
       "incidents": 0,
       "indexable": true
     },
@@ -2038,22 +2038,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/gaza-sky-geeks-technologieinstitute/",
-      "path": "/war-crimes/universities/de/gaza-sky-geeks-technologieinstitute/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/gaza-sky-geeks-technology-institutes/",
+      "path": "/war-crimes/universities/de/gaza-sky-geeks-technology-institutes/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-011",
-      "slug": "gaza-sky-geeks-technologieinstitute",
+      "slug": "gaza-sky-geeks-technology-institutes",
       "incidents": 0,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%BA%D8%B2%D8%A9-%D8%B3%D9%83%D8%A7%D9%8A-%D8%AC%D9%8A%D9%83%D8%B3-%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/",
-      "path": "/war-crimes/universities/ar/معاهد-غزة-سكاي-جيكس-معاهد-التكنولوجيا/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/gaza-sky-geeks-technology-institutes/",
+      "path": "/war-crimes/universities/ar/gaza-sky-geeks-technology-institutes/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-011",
-      "slug": "معاهد-غزة-سكاي-جيكس-معاهد-التكنولوجيا",
+      "slug": "gaza-sky-geeks-technology-institutes",
       "incidents": 0,
       "indexable": true
     },
@@ -2068,22 +2068,22 @@
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/de/al-aqsa-universitaet-khan-younis/",
-      "path": "/war-crimes/universities/de/al-aqsa-universitaet-khan-younis/",
+      "url": "https://palgenopedia.org/war-crimes/universities/de/al-aqsa-university-khan-younis/",
+      "path": "/war-crimes/universities/de/al-aqsa-university-khan-younis/",
       "lang": "de",
       "section": "universities",
       "id": "FAC-012",
-      "slug": "al-aqsa-universitaet-khan-younis",
+      "slug": "al-aqsa-university-khan-younis",
       "incidents": 3,
       "indexable": true
     },
     {
-      "url": "https://palgenopedia.org/war-crimes/universities/ar/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89-%D8%AE%D8%A7%D9%86-%D9%8A%D9%88%D9%86%D8%B3/",
-      "path": "/war-crimes/universities/ar/جامعة-الأقصى-خان-يونس/",
+      "url": "https://palgenopedia.org/war-crimes/universities/ar/al-aqsa-university-khan-younis/",
+      "path": "/war-crimes/universities/ar/al-aqsa-university-khan-younis/",
       "lang": "ar",
       "section": "universities",
       "id": "FAC-012",
-      "slug": "جامعة-الأقصى-خان-يونس",
+      "slug": "al-aqsa-university-khan-younis",
       "incidents": 3,
       "indexable": true
     },

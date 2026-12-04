@@ -261,68 +261,68 @@
   "universities": {
    "FAC-000": {
     "en": "/war-crimes/universities/gaza-university/",
-    "de": "/war-crimes/universities/de/gaza-universitaet/",
-    "ar": "/war-crimes/universities/ar/جامعة-غزة/"
+    "de": "/war-crimes/universities/de/gaza-university/",
+    "ar": "/war-crimes/universities/ar/gaza-university/"
    },
    "FAC-001": {
     "en": "/war-crimes/universities/islamic-university-of-gaza/",
-    "de": "/war-crimes/universities/de/islamische-universitaet-von-gaza/",
-    "ar": "/war-crimes/universities/ar/الجامعة-الإسلامية-في-غزة/"
+    "de": "/war-crimes/universities/de/islamic-university-of-gaza/",
+    "ar": "/war-crimes/universities/ar/islamic-university-of-gaza/"
    },
    "FAC-002": {
     "en": "/war-crimes/universities/israa-university/",
-    "de": "/war-crimes/universities/de/israa-universitaet/",
-    "ar": "/war-crimes/universities/ar/جامعة-إسراء/"
+    "de": "/war-crimes/universities/de/israa-university/",
+    "ar": "/war-crimes/universities/ar/israa-university/"
    },
    "FAC-003": {
     "en": "/war-crimes/universities/al-azhar-university-gaza/",
-    "de": "/war-crimes/universities/de/al-azhar-universitaet-gaza/",
-    "ar": "/war-crimes/universities/ar/جامعة-الأزهر-غزة/"
+    "de": "/war-crimes/universities/de/al-azhar-university-gaza/",
+    "ar": "/war-crimes/universities/ar/al-azhar-university-gaza/"
    },
    "FAC-004": {
     "en": "/war-crimes/universities/al-aqsa-university/",
-    "de": "/war-crimes/universities/de/al-aqsa-universitaet/",
-    "ar": "/war-crimes/universities/ar/جامعة-الأقصى/"
+    "de": "/war-crimes/universities/de/al-aqsa-university/",
+    "ar": "/war-crimes/universities/ar/al-aqsa-university/"
    },
    "FAC-005": {
     "en": "/war-crimes/universities/university-of-palestine/",
-    "de": "/war-crimes/universities/de/universitaet-von-palaestina/",
-    "ar": "/war-crimes/universities/ar/جامعة-فلسطين/"
+    "de": "/war-crimes/universities/de/university-of-palestine/",
+    "ar": "/war-crimes/universities/ar/university-of-palestine/"
    },
    "FAC-006": {
     "en": "/war-crimes/universities/palestine-technical-college/",
-    "de": "/war-crimes/universities/de/palaestinensisches-technisches-college/",
-    "ar": "/war-crimes/universities/ar/كلية-فلسطين-التقنية/"
+    "de": "/war-crimes/universities/de/palestine-technical-college/",
+    "ar": "/war-crimes/universities/ar/palestine-technical-college/"
    },
    "FAC-007": {
     "en": "/war-crimes/universities/university-college-of-applied-sciences-ucas/",
     "de": "/war-crimes/universities/de/university-college-of-applied-sciences-ucas/",
-    "ar": "/war-crimes/universities/ar/كلية-العلوم-التطبيقية-الجامعية-ucas/"
+    "ar": "/war-crimes/universities/ar/university-college-of-applied-sciences-ucas/"
    },
    "FAC-008": {
     "en": "/war-crimes/universities/al-quds-open-university-gaza/",
     "de": "/war-crimes/universities/de/al-quds-open-university-gaza/",
-    "ar": "/war-crimes/universities/ar/جامعة-القدس-المفتوحة-غزة/"
+    "ar": "/war-crimes/universities/ar/al-quds-open-university-gaza/"
    },
    "FAC-009": {
     "en": "/war-crimes/universities/arab-college-for-applied-sciences/",
-    "de": "/war-crimes/universities/de/arabische-hochschule-fuer-angewandte-wissenschaften/",
-    "ar": "/war-crimes/universities/ar/الكلية-العربية-للعلوم-التطبيقية/"
+    "de": "/war-crimes/universities/de/arab-college-for-applied-sciences/",
+    "ar": "/war-crimes/universities/ar/arab-college-for-applied-sciences/"
    },
    "FAC-010": {
     "en": "/war-crimes/universities/palestine-college-of-nursing-and-midwifery/",
-    "de": "/war-crimes/universities/de/palestine-college-fuer-krankenpflege-und-hebammenwesen/",
-    "ar": "/war-crimes/universities/ar/كلية-فلسطين-للتمريض-والقبالة/"
+    "de": "/war-crimes/universities/de/palestine-college-of-nursing-and-midwifery/",
+    "ar": "/war-crimes/universities/ar/palestine-college-of-nursing-and-midwifery/"
    },
    "FAC-011": {
     "en": "/war-crimes/universities/gaza-sky-geeks-technology-institutes/",
-    "de": "/war-crimes/universities/de/gaza-sky-geeks-technologieinstitute/",
-    "ar": "/war-crimes/universities/ar/معاهد-غزة-سكاي-جيكس-معاهد-التكنولوجيا/"
+    "de": "/war-crimes/universities/de/gaza-sky-geeks-technology-institutes/",
+    "ar": "/war-crimes/universities/ar/gaza-sky-geeks-technology-institutes/"
    },
    "FAC-012": {
     "en": "/war-crimes/universities/al-aqsa-university-khan-younis/",
-    "de": "/war-crimes/universities/de/al-aqsa-universitaet-khan-younis/",
-    "ar": "/war-crimes/universities/ar/جامعة-الأقصى-خان-يونس/"
+    "de": "/war-crimes/universities/de/al-aqsa-university-khan-younis/",
+    "ar": "/war-crimes/universities/ar/al-aqsa-university-khan-younis/"
    }
   },
   "schools": {
