@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-19",
-  "count": 408,
+  "count": 411,
   "pages": [
     {
       "url": "https://palgenopedia.org/war-crimes/hospitals/al-shifa-medical-complex/",
@@ -3059,6 +3059,36 @@
       "section": "schools",
       "id": "FAC-026",
       "slug": "مدرسة-النزلة",
+      "incidents": 1,
+      "indexable": true
+    },
+    {
+      "url": "https://palgenopedia.org/war-crimes/schools/al-nibras-girls-school/",
+      "path": "/war-crimes/schools/al-nibras-girls-school/",
+      "lang": "en",
+      "section": "schools",
+      "id": "FAC-027",
+      "slug": "al-nibras-girls-school",
+      "incidents": 1,
+      "indexable": true
+    },
+    {
+      "url": "https://palgenopedia.org/war-crimes/schools/de/al-nibras-maedchenschule/",
+      "path": "/war-crimes/schools/de/al-nibras-maedchenschule/",
+      "lang": "de",
+      "section": "schools",
+      "id": "FAC-027",
+      "slug": "al-nibras-maedchenschule",
+      "incidents": 1,
+      "indexable": true
+    },
+    {
+      "url": "https://palgenopedia.org/war-crimes/schools/ar/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D8%B1%D8%A7%D8%B3-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D8%AA/",
+      "path": "/war-crimes/schools/ar/مدرسة-النبراس-للبنات/",
+      "lang": "ar",
+      "section": "schools",
+      "id": "FAC-027",
+      "slug": "مدرسة-النبراس-للبنات",
       "incidents": 1,
       "indexable": true
     },

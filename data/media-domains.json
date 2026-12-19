@@ -268,6 +268,25 @@
    "video": 1,
    "image": 0
   },
+  "encrypted-tbn0.gstatic.com": {
+   "count": 1,
+   "sample": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7uXfsK1J8q78WoJR6opidEenrTWg18pjC4TnsFU2UuF_FcNGUkOwLTcZd&s=10",
+   "archived": 0,
+   "pending": 0,
+   "deferred": 0,
+   "urls": [
+    {
+     "u": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7uXfsK1J8q78WoJR6opidEenrTWg18pjC4TnsFU2UuF_FcNGUkOwLTcZd&s=10",
+     "role": "image",
+     "status": "new",
+     "snap": "",
+     "method": "",
+     "manual": false
+    }
+   ],
+   "video": 0,
+   "image": 1
+  },
   "english.palinfo.com": {
    "count": 1,
    "sample": "https://english.palinfo.com/news/2025/04/23/337937",
@@ -1136,7 +1155,7 @@
    "deferred": 0,
    "urls": [
     {
-     "u": "https://www.reutersconnect.com/_next/image?url=https%3A%2F%2Fcdn1.agency.thomsonreuters.com%2Fwatermark%2Ftag%3Areuters.com%2C2025%3Anewsml_MT1ANADL000ZI8WP3%3A1025606262%2Ftag%3Areuters.com%2C2025%3Abinary_MT1ANADL000ZI8WP3-VIEWIMAGE%2F800x800%3Fpartner%3Dtrue%26Expires%3D2105213605%26Signature%3DawZV1Ojf8wDqVD1mU4UHMnsdKwb6Nc8Yisvx882YQdPajPBrphnx28M2chBaKSMWavNC1eXcRe7SCRkBb7WG281oYuanmp5YihKzFHl2qVkrFq3yyHRcbBlj27CQoEDNlsDgAnjSRPKePL09pCpmlBbqiaQPvL1wTAI5IWkjCO49z42TWORYE0NiLJG8FhDPkfNxBwvrikkrjLq2GYW5A9QeqroEbxfDlEw64jwDuc3ZaDI6d6djDvPlsGR--CIrEd9f9lrYwhtiLSJnUxGpwf5J1phE4~g0meLAygk-bkgF5yixCVagu9eK8zAiO3TjNyknk5elywFYbejBtwjL4Q__%26Key-Pair-Id%3DAPKAJ7VIBMO3UCTTZSWQ&w=1920&q=75",
+     "u": "https://www.reutersconnect.com/item/palestinian-families-shelter-in-the-ruins-of-150-year-old-school-in-gaza/dGFnOnJldXRlcnMuY29tLDIwMjU6bmV3c21sX01UMUFOQURMMDAwWkk4V1BZ",
      "role": "image",
      "status": "new",
      "snap": "",
@@ -1400,7 +1419,7 @@
    "image": 0
   },
   "x.com": {
-   "count": 35,
+   "count": 36,
    "sample": "https://x.com/PalestineRCS/status/1731771874009297338",
    "archived": 0,
    "pending": 0,
@@ -1420,6 +1439,14 @@
      "status": "deferred",
      "snap": "",
      "method": "manual",
+     "manual": false
+    },
+    {
+     "u": "https://x.com/DropSiteNews/status/2132858898059071618",
+     "role": "video",
+     "status": "new",
+     "snap": "",
+     "method": "",
      "manual": false
     },
     {
@@ -1687,7 +1714,7 @@
      "manual": false
     }
    ],
-   "video": 23,
+   "video": 24,
    "image": 12
   },
   "youtu.be": {

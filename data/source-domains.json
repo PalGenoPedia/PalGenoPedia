@@ -2451,6 +2451,25 @@
    "primary": 1,
    "secondary": 1
   },
+  "gettyimages.in": {
+   "count": 1,
+   "sample": "https://www.gettyimages.in/detail/news-photo/an-inside-view-of-the-heavily-damaged-haifa-school-where-news-photo/2250422270",
+   "archived": 0,
+   "pending": 0,
+   "deferred": 0,
+   "urls": [
+    {
+     "u": "https://www.gettyimages.in/detail/news-photo/an-inside-view-of-the-heavily-damaged-haifa-school-where-news-photo/2250422270",
+     "role": "secondary",
+     "status": "new",
+     "snap": "",
+     "method": "",
+     "manual": false
+    }
+   ],
+   "primary": 0,
+   "secondary": 1
+  },
   "gigaza.org": {
    "count": 4,
    "sample": "https://gigaza.org/en/war-damage/al-quds-hospital-palestinian-red-crescent-society",
@@ -2986,6 +3005,25 @@
    "urls": [
     {
      "u": "https://www.inss.org.il/wp-content/uploads/sites/2/systemfiles/(FILE)1190277272.pdf",
+     "role": "primary",
+     "status": "new",
+     "snap": "",
+     "method": "",
+     "manual": false
+    }
+   ],
+   "primary": 1,
+   "secondary": 0
+  },
+  "instagram.com": {
+   "count": 1,
+   "sample": "https://www.instagram.com/reels/Dg-gCT_MhHm",
+   "archived": 0,
+   "pending": 0,
+   "deferred": 0,
+   "urls": [
+    {
+     "u": "https://www.instagram.com/reels/Dg-gCT_MhHm",
      "role": "primary",
      "status": "new",
      "snap": "",
@@ -7103,7 +7141,7 @@
    "secondary": 1
   },
   "x.com": {
-   "count": 57,
+   "count": 58,
    "sample": "https://x.com/PalestineRCS/status/1731771874009297338",
    "archived": 0,
    "pending": 0,
@@ -7558,6 +7596,14 @@
      "manual": false
     },
     {
+     "u": "https://x.com/palinfoen/status/2132820224974217360/video/1",
+     "role": "secondary",
+     "status": "new",
+     "snap": "",
+     "method": "",
+     "manual": false
+    },
+    {
      "u": "https://x.com/ytirawi/status/1789942261209325757?s=46&fbclid=IwZXh0bgNhZW0CMTAAAR3j1RdjkSsbE9GV1GA9V5aEyAkGwqGc-FMhED5EGzZOcazau1nfvQL8kZw_aem_ZmFrZWR1bW15MTZieXRlcw",
      "role": "secondary",
      "status": "deferred",
@@ -7567,7 +7613,7 @@
     }
    ],
    "primary": 9,
-   "secondary": 48
+   "secondary": 49
   },
   "youtube.com": {
    "count": 4,
